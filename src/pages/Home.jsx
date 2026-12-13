@@ -3,7 +3,7 @@ import Carousel from '../components/Carousel'
 import Category from '../components/Category'
 import ProductSection from '../components/ProductSection'
 import OfferBanner from '../components/OfferBanner'
-import Newsletter from "../components/Newsletter";
+import NewsLetter from "../components/NewsLetter";
 import Testimonials from '../components/Testimonials'
 
 
@@ -15,7 +15,7 @@ const Home =()=> {
       <ProductSection/>
       <OfferBanner/>
       <Testimonials/>
-      <Newsletter />
+      <NewsLetter />
       
       
       </div>
