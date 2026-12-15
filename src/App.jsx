@@ -44,7 +44,10 @@ const App = () => {
   }, []);
 
   return (
+
+     
     <BrowserRouter>
+    <h1>Hello GitHub!</h1>
       <Navbar location={location} getLocation={getLocation} />
        <BackToTop />
       <Routes>
